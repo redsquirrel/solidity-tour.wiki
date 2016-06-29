@@ -1,0 +1,1 @@
+* In order to facilitate contributions, each page of content needs to have a link to the page's source in Github.
